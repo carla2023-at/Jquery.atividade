@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(80deg, #14213d, #1fbdb0);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-container {
+    width: 380px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(40, 0, 90, 0.4);
+}
+
+.register-container h1 {
+    text-align: left;
+    margin-bottom: 25px;
+    color: #1f6f8b;
+}
+
+.register-container h2 {
+    text-align: center;
+}
+
+.campo {
+    margin-top: 15px;
+    display: block;
+}
+
+.campo label {
+    display: block;
+    margin-left: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+.campo input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo input:focus {
+    border-color: #1f6f8b;
+    box-shadow: 0 0 5px rgba(31, 111, 139, 0.4);
+}
+
+
+.campo input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+.campo label + input[type="radio"],
+.campo input[type="radio"] + label {
+    display: inline-block;
+}
+
+.campo select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.campo select:focus {
+    border-color: #1f6f8b;
+    box-shadow: 0 0 5px rgba(31, 111, 139, 0.4);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #13213d;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.5s;
+    margin-top: 10px;
+    display: block;
+}
+
+button:hover {
+    background-color: #1f6f8b;
+}
+
+#btnVoltarLogin {
+    background-color: transparent;
+    color: #13213d;
+    border: 1px solid #13213d;
+    margin-top: 10px;
+}
+
+#btnVoltarLogin:hover {
+    background-color: #13213d;
+    color: white;
+}
+
+.mensagem {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+    display: block;
+}
+
+.erro {
+    color: #d00000;
+}
+
+.sucesso {
+    color: #2b9348;
+}
